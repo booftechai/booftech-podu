@@ -1,1 +1,224 @@
-<!doctype html><html><head><meta charset="utf-8"><title>booftech.podu.dev</title></head><body><h1>booftech.podu.dev</h1></body></html></h1></body></title></head></html>
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بوف‌تک | هوش مصنوعی، ساده و کاربردی</title>
+<meta name="description" content="بوف‌تک؛ آموزش و ترفند هوش مصنوعی به زبان ساده و خودمونی. ابزارها رو تست می‌کنیم و صادقانه می‌گیم چی رایگانه، چی پولی و به درد کی می‌خوره.">
+<link rel="icon" href="owl.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
+<style>
+:root{--bg:#070d1a;--bg2:#0b1428;--card:#101b33;--card2:#14223f;--line:#1e2f52;--text:#eef3ff;--muted:#9db0d4;--amber:#ffb020;--teal:#19d3c5;--radius:20px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Vazirmatn,Tahoma,sans-serif;background:radial-gradient(900px 500px at 85% -5%,rgba(25,211,197,.16),transparent 60%),radial-gradient(800px 500px at 5% 0%,rgba(255,176,32,.13),transparent 60%),var(--bg);color:var(--text);line-height:1.9}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:50;background:rgba(7,13,26,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:14px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:12px;font-weight:900;font-size:22px}
+.logo img{width:46px;height:46px;border-radius:50%;border:2px solid var(--amber);object-fit:cover}
+.logo small{display:block;font-size:11px;color:var(--muted);font-weight:400;line-height:1.4}
+.nav nav{margin-inline-start:auto;display:flex;gap:6px;flex-wrap:wrap}
+.nav nav a{padding:7px 14px;border-radius:999px;color:var(--muted);font-size:14px}
+.nav nav a:hover{background:var(--card);color:var(--text)}
+.hero{padding:70px 0 46px;text-align:center}
+.hero .badge{display:inline-block;background:rgba(25,211,197,.12);color:var(--teal);border:1px solid rgba(25,211,197,.35);padding:4px 16px;border-radius:999px;font-size:13px;margin-bottom:20px}
+.hero h1{font-size:clamp(34px,6vw,58px);font-weight:900;line-height:1.5}
+.hero h1 .amber{color:var(--amber)}
+.hero h1 .teal{color:var(--teal)}
+.hero p{color:var(--muted);max-width:640px;margin:18px auto 0;font-size:17px}
+.hero .cta{margin-top:30px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 28px;border-radius:999px;font-weight:700;font-size:15px;border:1px solid var(--line);background:var(--card)}
+.btn.primary{background:linear-gradient(135deg,var(--amber),#ff8a00);color:#1a1200;border:none}
+.btn:hover{transform:translateY(-2px)}
+.stats{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:44px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 26px;min-width:150px}
+.stat b{font-size:24px;color:var(--amber);display:block;line-height:1.5}
+.stat span{color:var(--muted);font-size:13px}
+section{padding:44px 0}
+.sec-head{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.sec-head h2{font-size:28px;font-weight:900}
+.sec-head p{color:var(--muted);font-size:14px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.search{flex:1;min-width:220px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:12px 20px;color:var(--text);font-family:inherit;font-size:15px;outline:none}
+.search:focus{border-color:var(--teal)}
+.chip{background:var(--card);border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:10px 18px;cursor:pointer;font-family:inherit;font-size:14px}
+.chip.active{background:var(--teal);color:#04211e;border-color:var(--teal);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:18px}
+.post{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--radius);padding:24px;cursor:pointer;transition:.2s;display:flex;flex-direction:column;gap:10px}
+.post:hover{transform:translateY(-4px);border-color:var(--teal)}
+.post .cat{align-self:flex-start;background:rgba(255,176,32,.13);color:var(--amber);border-radius:999px;padding:2px 12px;font-size:12px;font-weight:700}
+.post h3{font-size:20px;font-weight:800;line-height:1.7}
+.post p{color:var(--muted);font-size:14.5px;flex:1}
+.post .meta{display:flex;justify-content:space-between;color:var(--muted);font-size:12.5px;border-top:1px solid var(--line);padding-top:12px}
+.post .meta .more{color:var(--teal);font-weight:700}
+.empty{text-align:center;color:var(--muted);padding:50px 0;display:none}
+.about{background:var(--bg2);border-block:1px solid var(--line)}
+.about .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.feature{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.feature .icon{font-size:30px;margin-bottom:10px}
+.feature h3{font-size:18px;margin-bottom:6px}
+.feature p{color:var(--muted);font-size:14.5px}
+.social{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.social a{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:block;transition:.2s}
+.social a:hover{border-color:var(--amber);transform:translateY(-3px)}
+.social b{font-size:18px;display:block}
+.social span{color:var(--muted);font-size:14px;direction:ltr;display:inline-block}
+footer{border-top:1px solid var(--line);padding:34px 0;text-align:center;color:var(--muted);font-size:14px}
+footer .owl{font-size:26px}
+.modal{position:fixed;inset:0;background:rgba(3,6,14,.78);backdrop-filter:blur(6px);display:none;z-index:100;padding:18px;overflow:auto}
+.modal.open{display:block}
+.sheet{max-width:760px;margin:30px auto;background:var(--bg2);border:1px solid var(--line);border-radius:24px;padding:34px}
+.sheet .cat{background:rgba(255,176,32,.13);color:var(--amber);border-radius:999px;padding:2px 12px;font-size:12px;font-weight:700}
+.sheet h2{font-size:28px;font-weight:900;line-height:1.7;margin:14px 0 6px}
+.sheet .date{color:var(--muted);font-size:13px;margin-bottom:18px}
+.sheet h4{font-size:18px;margin:24px 0 8px;color:var(--teal)}
+.sheet p,.sheet li{color:#d7e1f5;font-size:16px}
+.sheet ol{padding-inline-start:22px}
+.sheet li{margin-bottom:8px}
+.sheet .note{background:rgba(255,176,32,.09);border:1px solid rgba(255,176,32,.35);border-radius:14px;padding:14px 18px;margin-top:20px;font-size:15px}
+.sheet .link-btn{margin-top:24px}
+.close{float:left;background:var(--card);border:1px solid var(--line);color:var(--text);width:40px;height:40px;border-radius:50%;cursor:pointer;font-size:18px}
+@media(max-width:640px){.hero{padding:44px 0 30px}.sheet{padding:24px}.nav nav{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#">
+      <img src="owl.jpg" alt="بوف‌تک">
+      <span>بوف‌تک<small>هوش مصنوعی، ساده و کاربردی</small></span>
+    </a>
+    <nav>
+      <a href="#posts">مطلب‌ها</a>
+      <a href="#about">درباره بوف‌تک</a>
+      <a href="#follow">دنبالمون کن</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap hero">
+  <span class="badge">🦉 آموزش و ترفند هوش مصنوعی</span>
+  <h1>هوش مصنوعی رو<br><span class="amber">ساده</span> و <span class="teal">کاربردی</span> یاد بگیر</h1>
+  <p>اینجا ابزارهای هوش مصنوعی رو خودمون تست می‌کنیم و صادقانه می‌گیم چی رایگانه، چی پولیه، کجاش خوبه و کجاش به دردت نمی‌خوره. بدون اغراق، بدون حرفای گنده.</p>
+  <div class="cta">
+    <a class="btn primary" href="#posts">مطلب‌ها رو ببین</a>
+    <a class="btn" href="https://t.me/BoofTechAI" target="_blank" rel="noopener">کانال تلگرام</a>
+  </div>
+  <div class="stats">
+    <div class="stat"><b id="stat-posts">0</b><span>مطلب آموزشی</span></div>
+    <div class="stat"><b>100%</b><span>تست‌شده و صادقانه</span></div>
+    <div class="stat"><b>فارسی</b><span>خودمونی و ساده</span></div>
+  </div>
+</div>
+
+<section id="posts">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2>آخرین مطلب‌ها</h2><p>هر مطلبی که تو شبکه‌های اجتماعی می‌ذاریم، نسخه کاملش اینجاست.</p></div>
+    </div>
+    <div class="tools">
+      <input class="search" id="search" type="search" placeholder="جست‌وجو کن… مثلاً صدا، عکس، ویدیو">
+      <div id="chips"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty">چیزی پیدا نشد؛ یه کلمه دیگه امتحان کن.</div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="sec-head"><div><h2>بوف‌تک چطوری کار می‌کنه؟</h2></div></div>
+    <div class="cols">
+      <div class="feature"><div class="icon">🔍</div><h3>اول تست، بعد معرفی</h3><p>هر ابزاری رو قبل از معرفی خودمون امتحان می‌کنیم؛ مخصوصاً کیفیت فارسیش رو. اگه فارسیش خوب نباشه، همون رو می‌گیم.</p></div>
+      <div class="feature"><div class="icon">💸</div><h3>رایگان یعنی واقعاً رایگان</h3><p>اگه ابزاری پلن رایگانش محدوده یا بعداً پولی می‌شه، از اول شفاف می‌گیم تا وسط کار غافلگیر نشی.</p></div>
+      <div class="feature"><div class="icon">🪜</div><h3>قدم‌به‌قدم، برای مبتدی</h3><p>طرز استفاده رو مرحله‌به‌مرحله و ساده توضیح می‌دیم؛ جوری که اگه اولین بارته هم بتونی انجامش بدی.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="follow">
+  <div class="wrap">
+    <div class="sec-head"><div><h2>دنبالمون کن</h2><p>مطلب‌های تازه اول اونجا میان.</p></div></div>
+    <div class="social">
+      <a href="https://x.com/BoofTechAI" target="_blank" rel="noopener"><b>𝕏 ایکس</b><span>@BoofTechAI</span></a>
+      <a href="https://t.me/BoofTechAI" target="_blank" rel="noopener"><b>✈️ تلگرام</b><span>@BoofTechAI</span></a>
+      <a href="https://instagram.com/booftechai" target="_blank" rel="noopener"><b>📸 اینستاگرام</b><span>@booftechai</span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="owl">🦉</div>
+  <p>بوف‌تک؛ هوش مصنوعی، ساده و کاربردی</p>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="sheet" id="sheet"></div>
+</div>
+
+<script>
+const POSTS=[
+{
+ id:"clapclap",cat:"صدا",date:"آذر ۱۴۰۵",
+ title:"صدا رو با توضیح پیدا کن، نه با اسم فایل",
+ summary:"اگه یه عالمه فایل صدا داری و پیداکردن یه افکت خاص توش عذابه، این ابزار با توضیح متنی همون صدا رو برات پیدا می‌کنه.",
+ intro:"ClapClap یه برنامه آماده هست که فایل‌های صدای روی سیستمت رو اسکن می‌کنه و بعدش کافیه به انگلیسی توضیح بدی دنبال چه صدایی هستی؛ مثلاً صدای شمشیر که تو هوا حرکت می‌کنه. خودش نزدیک‌ترین صداها رو از بین فایل‌های خودت پیدا می‌کنه.",
+ steps:["برنامه رو نصب و باز کن.","با گزینه Add Folder پوشه‌ای که فایل‌های صدات توشه رو بهش بده.","صبر کن اسکن پوشه تموم بشه؛ بسته به تعداد فایل‌ها ممکنه چند دقیقه طول بکشه.","تو کادر جست‌وجو به انگلیسی توضیح بده دنبال چه صدایی هستی و نتیجه‌ها رو گوش بده."],
+ note:"یادت باشه جست‌وجو رو انگلیسی بنویسی؛ توضیح فارسی رو خوب نمی‌فهمه.",
+ link:"https://github.com/booftechai"
+},
+{
+ id:"tweetxer-fa",cat:"ابزار کاربردی",date:"دی ۱۴۰۵",
+ title:"حذف دسته‌ای پست‌های قدیمی ایکس، با رابط فارسی",
+ summary:"نسخه فارسی TweetXer رو ساختیم تا پست‌های قدیمی ایکس رو دسته‌ای پاک کنی؛ با یه بخش مهم: پست‌هایی که نمی‌خوای پاک بشن رو جدا نگه می‌داره.",
+ intro:"TweetXer یه اسکریپت هست که تو کنسول مرورگر اجرا می‌شه و پست‌های قدیمی حسابت رو دسته‌ای حذف می‌کنه. نسخه فارسیش رو با رابط راست‌چین ساختیم و یه کادر «پست‌هایی که پاک نشوند» بهش اضافه کردیم؛ لینک هر پستی رو که می‌خوای بمونه، هر کدوم تو یه خط می‌ذاری و اونا دست نمی‌خورن.",
+ steps:["اول از تنظیمات ایکس، آرشیو حسابت رو دانلود کن؛ فایل پست‌ها از اونجا خونده می‌شه.","صفحه ایکس رو تو مرورگر کامپیوتر باز کن و با F12 کنسول رو بیار.","اسکریپت فارسی رو تو کنسول پیست و اجرا کن.","فایل پست‌های آرشیو رو بهش بده و پست‌هایی که می‌خوای بمونن رو تو کادر مخصوصش بذار.","قبل از حذف، تعداد پست‌هایی که پاک می‌شن رو نشونت می‌ده؛ چک کن و بعد تایید کن."],
+ note:"حذف پست برگشت نداره؛ قبل از تایید نهایی، تعداد و لیست نگه‌داشته‌ها رو حتماً یه بار چک کن.",
+ link:"https://github.com/booftechai/tweetxer-fa"
+},
+{
+ id:"freebuff",cat:"کدنویسی",date:"دی ۱۴۰۵",
+ title:"دستیار کدنویسی رایگان که واقعاً به درد می‌خوره؟",
+ summary:"Freebuff رو تست کردیم؛ ببینیم برای کدنویسی روزمره چقدر روش می‌شه حساب کرد و محدودیت‌هاش چیه.",
+ intro:"Freebuff یه دستیار کدنویسی هوش مصنوعی هست که می‌تونی باهاش کد بنویسی، خطاها رو پیدا کنی و پروژه‌ت رو جلو ببری. ما تستش کردیم و تجربه‌مون رو تو کانال و اینستاگرام بوف‌تک گذاشتیم.",
+ steps:["تو سایتش ثبت‌نام کن و وارد شو.","پروژه یا سؤالت رو بهش بده و ازش بخواه قدم‌به‌قدم جلو بره.","خروجی رو قبل از استفاده حتماً خودت چک کن؛ هیچ دستیار کدنویسی‌ای بی‌خطا نیست."],
+ note:"مثل همه ابزارهای رایگان، سقف استفاده داره؛ برای کار سنگین و هرروزه روش حساب قطعی باز نکن.",
+ link:"https://t.me/BoofTechAI"
+}
+];
+const grid=document.getElementById('grid'),chipsBox=document.getElementById('chips'),search=document.getElementById('search'),empty=document.getElementById('empty');
+let activeCat='همه';
+const cats=['همه',...new Set(POSTS.map(p=>p.cat))];
+cats.forEach(c=>{const b=document.createElement('button');b.className='chip'+(c===activeCat?' active':'');b.textContent=c;b.onclick=()=>{activeCat=c;document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('active',x.textContent===c));render()};chipsBox.appendChild(b)});
+document.getElementById('stat-posts').textContent=POSTS.length.toLocaleString('fa-IR');
+function render(){
+ const q=search.value.trim();
+ const list=POSTS.filter(p=>(activeCat==='همه'||p.cat===activeCat)&&(!q||(p.title+p.summary+p.cat).includes(q)));
+ grid.innerHTML=list.map(p=>`<article class="post" onclick="openPost('${p.id}')">
+   <span class="cat">${p.cat}</span><h3>${p.title}</h3><p>${p.summary}</p>
+   <div class="meta"><span>${p.date}</span><span class="more">ادامه مطلب ←</span></div></article>`).join('');
+ empty.style.display=list.length?'none':'block';
+}
+search.addEventListener('input',render);render();
+const modal=document.getElementById('modal'),sheet=document.getElementById('sheet');
+function openPost(id){
+ const p=POSTS.find(x=>x.id===id);if(!p)return;
+ sheet.innerHTML=`<button class="close" onclick="closePost()" aria-label="بستن">✕</button>
+ <span class="cat">${p.cat}</span><h2>${p.title}</h2><div class="date">${p.date} · بوف‌تک</div>
+ <p>${p.intro}</p>
+ <h4>⚙️ چطوری استفاده کنی؟</h4>
+ <ol>${p.steps.map(s=>`<li>${s}</li>`).join('')}</ol>
+ <div class="note">📌 ${p.note}</div>
+ <a class="btn primary link-btn" href="${p.link}" target="_blank" rel="noopener">لینک مستقیم ابزار</a>`;
+ modal.classList.add('open');document.body.style.overflow='hidden';
+ history.replaceState(null,'','#'+id);
+}
+function closePost(){modal.classList.remove('open');document.body.style.overflow='';history.replaceState(null,'','#posts')}
+modal.addEventListener('click',e=>{if(e.target===modal)closePost()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closePost()});
+if(location.hash.length>1)openPost(location.hash.slice(1));
+</script>
+</body>
+</html>
